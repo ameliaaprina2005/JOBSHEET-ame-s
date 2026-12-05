@@ -2,10 +2,10 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests',
-  testIdAttribute: 'data-test',
   reporter: [['html', { open: 'never' }], ['list']],
   use: {
     baseURL: 'https://www.saucedemo.com',
+    testIdAttribute: 'data-test',
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure',
   },
